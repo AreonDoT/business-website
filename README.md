@@ -1,36 +1,40 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# AreonDoT
 
-## Getting Started
+Сайт портфеля акций и облигаций на Next.js (App Router), Tailwind CSS v4 и Geist.
 
-First, run the development server:
+---
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## Скрипты
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+| Команда           | Описание                                      |
+|-------------------|-----------------------------------------------|
+| `npm run dev`     | Локальная разработка на http://localhost:3000|
+| `npm run build`   | Сборка продакшена                             |
+| `npm run start`   | Запуск собранной версии                       |
+| `npm run lint`    | Проверка ESLint                               |
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Структура сайта
 
-## Learn More
+### Страницы
 
-To learn more about Next.js, take a look at the following resources:
+| Страница       | Путь          | Описание                                                      |
+|----------------|---------------|---------------------------------------------------------------|
+| **Главная**    | `/`           | Оффер, показатели, услуги, портфели, тарифы, отзывы, блог    |
+| **Портфели**   | `/portfolios` | Детальные модели портфелей с составом акций и облигаций       |
+| **О нас**      | `/about`      | Миссия, ценности, команда и показатели компании               |
+| **Блог**       | `/blog`       | Статьи о рынке акций и облигаций, стратегии инвестирования    |
+| **Контакты**   | `/contact`    | Форма обратной связи, контактная информация, FAQ              |
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Компоненты
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+| Компонент      | Описание                                                      |
+|----------------|---------------------------------------------------------------|
+| **Navigation** | Навигационное меню для всех страниц с активным состоянием    |
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Настройка
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Контент задаётся через массивы данных в каждом `page.js`. Стили — утилиты Tailwind 4 с токенами в `globals.css`. Навигация автоматически подсвечивает текущую страницу.
